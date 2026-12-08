@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.74.1"
+  version: "4.74.2"
 
 package:
   name: nxstools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/nxstools/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0a3160b3c151fb25b441e2fdec0b3228d36f096d7f2904852f6d3c7a638f3ad3
+  sha256: c6498617d5480bc94aa7833bf3b462b2268afcb35392ee9af639df69247fbc44
 
 build:
   noarch: python
